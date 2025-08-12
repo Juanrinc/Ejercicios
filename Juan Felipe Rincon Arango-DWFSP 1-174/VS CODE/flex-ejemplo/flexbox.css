@@ -1,0 +1,18 @@
+.flex-container{
+    display: flex;
+    flex-wrap: wrap;/*hace que los items salten a la siguiente linea*/
+    padding: 5px;
+    background-color: plum;
+    border: 4px solid salmon;
+}
+.flex-item{
+    flex-grow: 1;/*permite que crezca sin un espacio extra*/
+    flex-basis: calc(33.33% - 10px);/*define el espacio a 1/3*/
+    /*estilos visuales*/
+    box-sizing: border-box;/*asegurando que no afecte el calculo*/
+    background-color: aqua;
+    padding: 20px;
+    margin: 5px;
+    text-align: center;
+    font-size: 16px;
+}

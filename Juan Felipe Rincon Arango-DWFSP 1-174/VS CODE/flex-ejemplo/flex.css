@@ -1,0 +1,12 @@
+.contenedor-padre{
+    display: flex;
+    justify-content: center; /* CEntrado horizontal */
+    align-items: center; /* Centrado vertical */
+    height: 300px;
+    background-color: #f0f0f0;
+}
+.hijo{
+    padding: 20px;
+    background-color: #3498db;
+    color: white;
+}

@@ -1,0 +1,16 @@
+.portada img{
+    width: 100%;
+    height: 273px;
+}
+.xiaomi img{
+    width: 300px;
+    height: 150px;
+}
+.huawei img{
+    width: 200px;
+    height: 150px;
+}
+#equipos{
+    grid-template-columns: auto;
+    
+}
